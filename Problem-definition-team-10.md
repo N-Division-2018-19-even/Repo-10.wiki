@@ -63,6 +63,7 @@ Goals can be ranked in order of decreasing value of importance and hence it is s
 1.Safety
 2.User friendly
 3.Cost
+4.Ease of handling
 
 Based on the information gathered through interaction with client, initial survey and completing phase the problem statement is formulated as follow
 
@@ -72,9 +73,9 @@ Gestured Machine should not have sharp edges ,that should be safety to handle, u
 
 ## 1.3 Constraints**
 
-a.Cost of the machine should not exceed Rs.5000.
+a.Cost of the machine should not exceed Rs.4000.
 
-b.Gestured machine should be light enough to carry.
+b.Gestured machine should be light enough to carry, weight betwwen 1kg to 2kg.
 
 c.The construction of the model should complete within 4 months.
 
@@ -89,4 +90,4 @@ The machine should not exceed Rs.5000, the machine should be light enough to car
 
 ## Problem definition version 1.3
 
-The machine should lift the objects of maximum 50 grams, so that it will be helpful in the manufacturing of watches and in other industrial applications .The machine should be light enough to carry ,it should be affordable, it should be safe to handle, and its making should get completed within a time period 4  months.
+The machine should lift the objects of maximum 50 grams, so that it will be helpful in lifting objects and in other industrial applications .The machine should be light enough to carry between 1kg to 2kg ,it should be affordable, it should be safe to handle, and its making should get completed within a time period 4  months.
