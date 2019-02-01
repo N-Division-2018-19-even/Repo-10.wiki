@@ -66,6 +66,16 @@ https://www.quora.com/What-is-the-difference-between-1A-adapter-and-2A-adapter-i
 https://www.engineersgarage.com/electronic-components/7805-voltage-regulator-ic
 
 
+DIY Projects
+
+https://youtu.be/AUseKV4cGWU
+
+https://youtu.be/ebx1oecOEl4
+
+
+
+
+
 |component| Market price in rupees|
 |-|-|
 1.Cable|65|
