@@ -79,6 +79,7 @@ c.The construction of the model should complete within 4 months.
 ## Problem definition version 1.2
 
 Gestured Machine should not have sharp edges, it should be safe to handle, user friendly and affordable.
+The machine should not exceed Rs.5000, the machine should be light enough to carry and the construction of model should be completed within 4 months.
 
 ## 1.3 Functions**
 
