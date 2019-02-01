@@ -84,7 +84,7 @@ The machine should not exceed Rs.5000, the machine should be light enough to car
 
 ## 1.3 Functions**
 
-The machine will hold, pick and place small objects of particularly mentioned size range (20g-50g) so that it will be helpful in reducing human effort in real world ( eg. in industries dealing with heavy objects)
+Its a prototype machine will hold, pick and place small objects of particularly mentioned size range (20g-50g) so that it will be helpful in reducing human effort in real world ( eg. in industries dealing with heavy objects)
 
 ## Problem definition version 1.3
 
