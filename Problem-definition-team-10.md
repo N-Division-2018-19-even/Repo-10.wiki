@@ -1,13 +1,13 @@
 
-**Case study**
+## Case study
 
-1 Need statement:**"Gesture based Robotics"**
+1 Need statement: "Gesture based Robotics"
 
-2 Designers:**Shraddha, Rachana, Vardaan, Vineet**
+2 Designers: Shraddha, Rachana, Vardaan, Vineet
 
-3 Client:**Sanjeev Kavale**
+3 Client: Sanjeev Kavale
 
-4 Users:**Science museum**
+4 Users: Science museum
 
 QUESTIONS| ANSWER| CATEGORY
 -|-|-
@@ -27,7 +27,7 @@ Brainstorming and basic literature survey helps the design team to understand th
 Following was the information obtained through basic research and customer interaction.
 
 
-**OBSERVATIONS FROM THE SURVEY**
+## OBSERVATIONS FROM THE SURVEY
 
 
 
@@ -37,7 +37,7 @@ Following was the information obtained through basic research and customer inter
 2.Based on the cost of competing products in the market| cost of the gestured machine lie within the range of Rs.3500 to Rs.4000
 3.While lifting the machine it may loose few inner materials| Machine should not have sharp edges and should be non-corrosive
 
-**1.1 Prepare a list of design objectives**
+## 1.1 Prepare a list of design objectives
 
 
 a.gestured machine should lift the objects of maximum 50 gms.
@@ -47,7 +47,7 @@ b.Machine should be controlled by arm.
 c.Should be user friendly.
 
 
-**1.2 Prioritize the identified design objectives**
+## 1.2 Prioritize the identified design objectives
 
 
 Objectives | safety | cost| user friendly| score|
@@ -64,11 +64,11 @@ Goals can be ranked in order of decreasing value of importance and hence it is s
 
 Based on the information gathered through interaction with client, initial survey and completing phase the problem statement is formulated as follow
 
-**Problem definition version 1.1**
+## Problem definition version 1.1
 
 Gestured Machine should not have sharp edges ,that should be safety to handle, user friendly and affordable  
 
-**1.3 Constraints**
+## 1.3 Constraints**
 
 a.cost of the machine should not exceed Rs.5000.
 
@@ -76,14 +76,14 @@ b.Gestured machine should light enough to carry.
 
 c.The device should complete within 4months.
 
-**Problem definition version 1.2**
+## Problem definition version 1.2
 
 Gestured Machine should not have sharp edges, that should be safety to handle, user friendly and affordable.
 
-**1.3 Functions**
+## 1.3 Functions**
 
 The machine will handle small objects so that it will be helpful in the manufacture industries(watch manufacturing).
 
-**Problem definition version 1.3**
+## Problem definition version 1.3
 
-The machine should lift the objects of maximum 50 grams, so that it will be helpful in the manufacturing of watches .The machine should be light enough to carry , that should be affordable, should be safety, and that should be completed within 4  months
+The machine should lift the objects of maximum 50 grams, so that it will be helpful in the manufacturing of watches .The machine should be light enough to carry , that should be affordable, should be safety, and that should be completed within 4  months.
