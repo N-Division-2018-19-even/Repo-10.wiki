@@ -87,4 +87,4 @@ The machine will handle small objects of particularly mentioned sizes so that it
 
 ## Problem definition version 1.3
 
-The machine should lift the objects of maximum 50 grams, so that it will be helpful in the manufacturing of watches and in other industrial applications .The machine should be light enough to carry , it should be affordable, it should be safe to handle, and its making should get completed within a time period 4  months.
+The machine should lift the objects of maximum 50 grams, so that it will be helpful in the manufacturing of watches and in other industrial applications .The machine should be light enough to carry ,it should be affordable, it should be safe to handle, and its making should get completed within a time period 4  months.
