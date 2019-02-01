@@ -29,6 +29,7 @@ Following was the information obtained through basic research and customer inter
 
 ## OBSERVATIONS FROM THE SURVEY
 
+Obtain the information through basic survey and customer interaction and arrive at requirements.
 
 
 |OBSERVATION FROM SURVEY| REQUIREMENTS|
