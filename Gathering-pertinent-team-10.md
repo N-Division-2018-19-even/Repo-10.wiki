@@ -65,4 +65,25 @@ https://blog.sparkfuneducation.com/what-is-jumper-wire
 https://www.quora.com/What-is-the-difference-between-1A-adapter-and-2A-adapter-in-mobile
 https://www.engineersgarage.com/electronic-components/7805-voltage-regulator-ic
 
+
+|component| Market price in rupees|
+-|-|
+1.Cable|65|
+2.IR sensor|60|
+3.30 RAM DC motor |180|
+4.Channel relay |95|
+5.Potentiometer|8|
+6.Bread board |75|
+7.Wire stripper |55|
+8.Single strand wire |35|
+9.LED assorted colour |20|
+10.Toy sevo |125|
+11.Stepper motor driver |50|
+12.Jumper wire |60|
+13.12 volt 2A adapter |150|
+14.Stepper motor |219|
+15.All in one resistor box |35|
+16.7805 IC |15|
+17.Arduino mega |525|
+
   
