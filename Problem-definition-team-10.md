@@ -18,7 +18,7 @@ QUESTIONS| ANSWER| CATEGORY
 5.What should be the average size of the machine?| 1 ft by 1 ft by 1 ft| Constraint|
 6.What is the budget for the required machine?| Within rupees 4000| Constraint|
 7.What is the maximum size of the object that the machine has to pick?| Object should be not weigh more than 50 grams| Constraint
-8.Why do you think a gesture-based machine is needed in today's world?|To reduce human effort in handling heavy objects used in industries| Function|
+8.Why do you think a gesture-based machine is needed in today's world?|To reduce human effort in handling heavy objects used in industries, construction sites etc.| Function|
 9.Should we code the machine or use a sensor to catch our gesture?| According to ease of making and handling| Function
 10.Can this gesture-based robot be used by a common man?| It can be used to by labors at construction sites to lift and place different materials| Function|
 
@@ -84,7 +84,7 @@ The machine should not exceed Rs.5000, the machine should be light enough to car
 
 ## 1.3 Functions**
 
-Its a prototype machine will hold, pick and place small objects of particularly mentioned size range (20g-50g) so that it will be helpful in reducing human effort in real world ( eg. in industries dealing with heavy objects)
+Its a prototype machine will hold, pick and place small objects of particularly mentioned size range (20g-50g) so that it will be helpful in reducing human effort in real world ( eg. in industries dealing with heavy objects, construction sites etc.)
 
 ## Problem definition version 1.3
 
