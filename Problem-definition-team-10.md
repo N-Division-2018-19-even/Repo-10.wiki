@@ -3,7 +3,7 @@
 
 1 Need statement: "Gesture based Robotics"-Gesture based robotics is slowly gaining its momentum in its industrial applications. A science museum is interested in showcasing this new trend
 
-2 Designers: Shraddha, Rachana, Vardaan, Vineet
+2 Designers: Rachana Sajjan, Vineet Lokur, Shraddha Mestri, Vardaan.
 
 3 Client: Sanjeev Kavale
 
@@ -70,20 +70,20 @@ Gestured Machine should not have sharp edges ,that should be safety to handle, u
 
 ## 1.3 Constraints**
 
-a.cost of the machine should not exceed Rs.5000.
+a.Cost of the machine should not exceed Rs.5000.
 
-b.Gestured machine should light enough to carry.
+b.Gestured machine should be light enough to carry.
 
-c.The device should complete within 4months.
+c.The construction of the model should complete within 4 months.
 
 ## Problem definition version 1.2
 
-Gestured Machine should not have sharp edges, that should be safety to handle, user friendly and affordable.
+Gestured Machine should not have sharp edges, it should be safe to handle, user friendly and affordable.
 
 ## 1.3 Functions**
 
-The machine will handle small objects so that it will be helpful in the manufacture industries(watch manufacturing).
+The machine will handle small objects of particularly mentioned sizes so that it will be helpful in the manufacturing industries(like watch manufacturing).
 
 ## Problem definition version 1.3
 
-The machine should lift the objects of maximum 50 grams, so that it will be helpful in the manufacturing of watches .The machine should be light enough to carry , that should be affordable, should be safety, and that should be completed within 4  months.
+The machine should lift the objects of maximum 50 grams, so that it will be helpful in the manufacturing of watches and in other industrial applications .The machine should be light enough to carry , it should be affordable, it should be safe to handle, and its making should get completed within a time period 4  months.
