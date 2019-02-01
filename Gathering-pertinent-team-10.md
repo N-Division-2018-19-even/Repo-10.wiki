@@ -67,7 +67,7 @@ https://www.engineersgarage.com/electronic-components/7805-voltage-regulator-ic
 
 
 |component| Market price in rupees|
--|-|
+|-|-|
 1.Cable|65|
 2.IR sensor|60|
 3.30 RAM DC motor |180|
