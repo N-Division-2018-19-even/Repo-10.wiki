@@ -83,8 +83,8 @@ Gestured Machine should not have sharp edges, it should be safe to handle, user 
 The machine should not exceed Rs.5000, the machine should be light enough to carry and the construction of model should be completed within 4 months.
 
 ## 1.3 Functions**
-
-Its a prototype machine will hold, pick and place small objects of particularly mentioned size range (20g-50g) so that it will be helpful in reducing human effort in real world ( eg. in industries dealing with heavy objects, construction sites etc.)
+1. Its a prototype machine will hold small objects.
+1. It should place small objects of particularly mentioned size range (20g-50g) so that it will be helpful in reducing human effort in real world ( eg. in industries dealing with heavy objects, construction sites etc.)
 
 ## Problem definition version 1.3
 
