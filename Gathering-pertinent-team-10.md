@@ -74,6 +74,7 @@ https://youtu.be/ebx1oecOEl4
 
 https://youtu.be/ouda7E6OGUU
 
+https://youtu.be/rejZmqRrKMc
 
 
 |component| Market price in rupees|
