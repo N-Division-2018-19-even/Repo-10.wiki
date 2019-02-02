@@ -32,11 +32,11 @@ Following was the information obtained through basic research and customer inter
 Obtain the information through basic survey and customer interaction and arrive at requirements.
 
 
-|OBSERVATION FROM SURVEY| REQUIREMENTS|
+|OBSERVATIONS FROM SURVEY| REQUIREMENTS|
 |-----------------------|-------------|
-1.Based on the weight of the machine and weight of the object can easily carry| The object weight should not exceed 50 gms
-2.Based on the cost of competing products in the market| cost of the gestured machine lie within the range of Rs.3500 to Rs.4000
-3.While lifting the machine it may loose few inner materials| Machine should not have sharp edges and should be non-corrosive
+1.Price of a gesture based machine in the market is around 2500| Cost of making should not exceed rupees 5000|
+2.Hand gesture controlled robot is used by physically challenged in wheel chairs| Machine should not be highly sophisticated|
+3.
 
 ## 1.1 Prepare a list of design objectives
 
