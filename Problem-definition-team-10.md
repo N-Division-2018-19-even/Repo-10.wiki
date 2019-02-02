@@ -14,7 +14,7 @@ QUESTIONS| ANSWER| CATEGORY
 1.What type of a gesture based robot is expected?| Hand gestures(arm)| Objective|
 2.What should be the average weight of the model?|Any particular small size so that it is light enough to carry it|Objective
 3.What should be the appearance of the palm of the model?| It should be a two fingered palm which will be picking and placing objects|Objective|
-4.What should be the average size of the machine?| 1 ft by 1 ft by 1 ft| Constraint|
+4.What should be the average size of the machine?| 1 ft x 1 ft x 1 ft| Constraint|
 5.What is the time constraint to complete the construction of this model?| Approximately 4 months|constraint|
 6.What is the budget for the required machine?| Within rupees 4000| Constraint|
 7.What is the maximum size of the object that the machine has to pick?| Object should be not weigh more than 50 grams| Constraint
