@@ -36,7 +36,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 |-----------------------|-------------|
 1.Price of a gesture based machine in the market is around 2500| Cost of making should not exceed rupees 5000|
 2.Hand gesture controlled robot is used by physically challenged in wheel chairs| Machine should not be highly sophisticated|
-3.
+
 
 ## 1.1 Prepare a list of design objectives
 
