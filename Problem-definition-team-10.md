@@ -16,7 +16,7 @@ QUESTIONS| ANSWER| CATEGORY
 3.What should be the appearance of the palm of the model?| It should be a two fingered palm which will be picking and placing objects|Objective|
 4.What should be the average size of the machine?| 1 ft x 1 ft x 1 ft| Constraint|
 5.What is the time constraint to complete the construction of this model?| Approximately 4 months|constraint|
-6.What is the budget for the required machine?| Within rupees 4000| Objective|
+6.What is the budget for the required machine?| Within rupees 4000|Constraint|
 7.What is the maximum size of the object that the machine has to pick?| Object should be not weigh more than 50 grams| Constraint
 8.Why do you think a gesture-based machine is needed in today's world?|To reduce human effort in handling heavy objects used in industries, construction sites etc.| Function|
 9.Should we code the machine or use a sensor to catch our gesture?| According to ease of making and handling| Function
