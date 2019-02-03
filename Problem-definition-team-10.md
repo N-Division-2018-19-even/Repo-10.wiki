@@ -21,7 +21,7 @@ QUESTIONS| ANSWER| CATEGORY
 9.What is the maximum size of the object that the machine should be able to pick?| Object should be not weigh more than 50 grams | constraint|
 10.Should we use a sensor or program the machine to catch the human-gesture?|Task depends on the ease of making and working | Function|
 11.What work should be performed by the gestured machine?| It should mimic the human gesture and pick up an object and place it | Function|
-12.How gestured machine should pick up the object?| The object should be picked up by two fingers| Function|
+12.How should the machine pick up the object?| The object should be picked up using the two fingers| Function|
 
 Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
 
