@@ -19,9 +19,9 @@ QUESTIONS| ANSWER| CATEGORY
 7.What should be the average size of the machine| 1 ft x 1 ft x 1 ft| Constraint|
 8.What is the time constraint to complete the construction of this model| Approximately 4 months|Constraint|
 9.What is the maximum size of the object that the machine has to pick| Object should be not weigh more than 50 grams | constraint|
-10.Why do you think a gesture-based machine is needed in today's world?|To reduce human work in handling too small objects like objects used in watch manufacturing| Function|
-11.Should we code the machine or use a sensor to catch our gesture?| According to ease of making and handling| Function|
-12.Can this gesture-based robot be used by a common man?| It can be used to by labors at construction sites to lift and place different materials| Function|
+10.How gestured machine should be performed?|The gestured based machine should sense the human gesture | Function|
+11.What work should be done by the gestured machine?| It should be able to pick up the objects and to be placed | Function|
+12.How gestured machine should pick up the object?| The object should be picked up by two fingers| Function|
 
 Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
 
