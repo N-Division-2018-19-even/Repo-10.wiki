@@ -1,6 +1,6 @@
 **Case study**
 
-1 Need statement:**Gesture based Robotics** Gesture based robotics is slowly gaining its momentum in industrial applications.A science museum is interested in showcasing this new trend.
+1 Need statement:## **Gesture based Robotics** Gesture based robotics is slowly gaining its momentum in industrial applications.A science museum is interested in showcasing this new trend.
 
 2 Designers:**Shraddha Mestri, Rachana Sajjan, Vardaan, Vineet Lokur**
 
@@ -51,15 +51,15 @@ c.Should be user friendly.
 **1.2 Prioritize the identified design objectives**
 
 
-Objectives | safety | cost| user friendly| score|
+Objectives | Precession | cost| user friendly| score|
 |-|-|-|-|-|
-safety|****|1|0|1
+Precession|****|1|0|1
 cost|1|****|1|2
 user friendly|1|0|****|1
 
 
 Goals can be ranked in order of decreasing value of importance and hence it is safety ,cost and user friendly.
-1.Safety
+1.Precession
 2.User friendly
 3.Cost
 
