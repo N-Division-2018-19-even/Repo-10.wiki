@@ -45,21 +45,21 @@ a.Machine should be affordable.
 
 b.Machine should be precise.
 
-c.Should be user friendly.
+c.Machine should be user friendly.
 
 
 **1.2 Prioritize the identified design objectives**
 
 
-Objectives | Precession | cost| user friendly| score|
+Objectives | Precision | cost| user friendly| score|
 |-|-|-|-|-|
-Precession|****|1|0|1
+Precision|****|1|0|1
 cost|1|****|1|2
 user friendly|1|0|****|1
 
 
 Goals can be ranked in order of decreasing value of importance and hence it is safety ,cost and user friendly.
-1.Precession
+1.Precision
 2.User friendly
 3.Cost
 
