@@ -10,17 +10,17 @@
 
 QUESTIONS| ANSWER| CATEGORY
 -|-|-
-1.What type of a gesture based robot is expected| Hand gestures(arm)| Objective|
+1.What type of a gesture based robot is expected?| Hand gestures(arm)| Objective|
 2.What is the budget for the required machine?| It should be affordable|Objective|
-3.How the palm of the model should appear| It should be a two fingered palm which will be picking and placing objects|Objective|
+3.What should be the appearance of the palm of the model?| It should be a two fingered palm which will be picking and placing objects|Objective|
 4.Should the model be designed in such a way that it can be used only by adults?|Usage of the model should not be limited to a particular age-group, it should also be safe to be used by children.|Objective|
 5.What should be the level of ease of handling of the machine?| It should not be too much sophisticated and should be user-friendly.|Objective|
-6.What should be the average weight of the model?|Any particular small size so that it is light enough to carry it|Objective|
-7.What should be the average size of the machine| 1 ft x 1 ft x 1 ft| Constraint|
-8.What is the time constraint to complete the construction of this model| Approximately 4 months|Constraint|
-9.What is the maximum size of the object that the machine has to pick| Object should be not weigh more than 50 grams | constraint|
-10.How gestured machine should be performed?|The gestured based machine should sense the human gesture | Function|
-11.What work should be done by the gestured machine?| It should be able to pick up the objects and to be placed | Function|
+6.What should be the average weight of the model?|Any particular small size so that it is light enough to carry |Objective|
+7.What should be the average size of the machine?| 1 ft x 1 ft x 1 ft| Constraint|
+8.What is the time constraint to complete the construction of this model?| Approximately 4 months|Constraint|
+9.What is the maximum size of the object that the machine should be able to pick?| Object should be not weigh more than 50 grams | constraint|
+10.Should we use a sensor or program the machine to catch the human-gesture?|Task depends on the ease of making and working | Function|
+11.What work should be performed by the gestured machine?| It should mimic the human gesture and pick up an object and place it | Function|
 12.How gestured machine should pick up the object?| The object should be picked up by two fingers| Function|
 
 Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
