@@ -41,9 +41,9 @@ Following was the information obtained through basic research and customer inter
 **1.1 Prepare a list of design objectives**
 
 
-a.gestured machine should lift the objects of maximum 50 gms.
+a.Machine should be affordable.
 
-b.Machine should be controlled by arm.
+b.Machine should be precise.
 
 c.Should be user friendly.
 
@@ -71,9 +71,9 @@ Gestured Machine should not have sharp edges ,that should be safety to handle, u
 
 **1.3 Constraints**
 
-a.cost of the machine should not exceed Rs.5000.
+a.Machine should pick the object of atleast 50 gms.
 
-b.Gestured machine should light enough to carry.
+b.Gestured machine should be around 1ft x 1ft x 1ft.
 
 c.The device should complete within 4 months.
 
