@@ -91,4 +91,4 @@ Gestured Machine should not have sharp edges, that should be safety to handle, u
 
 **Problem definition version 1.3**
 
-The machine should lift the objects of maximum 50 grams, so that it will be helpful in the manufacturing of watches .The machine should be light enough to carry , that should be affordable, should be safety, and that should be completed within 4  months
+The machine should be affordable, that should be precise, machine should be user friendly. Machine should pick the object of atleast 50 gms. The device should complete within 4 months. The gesture-based machine developed should sense the human gesture and accordingly perform the same action. It should be able to pick a particular object after catching the human gesture and drop the picked object in a place.The two fingers of the palm should be used by the machine to pick up the objects. 
