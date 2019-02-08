@@ -18,10 +18,12 @@ QUESTIONS| ANSWER| CATEGORY
 6.What should be the average weight of the model?|Any particular small size so that it is light enough to carry |Objective|
 7.What should be the average size of the machine?| 1 ft x 1 ft x 1 ft| Constraint|
 8.What is the time constraint to complete the construction of this model?| Approximately 4 months|Constraint|
-9.What is the maximum size of the object that the machine should be able to pick?| Object should be not weigh more than 50 grams | constraint|
-10.Should we use a sensor or program the machine to catch the human-gesture?|Task depends on the ease of making and working | Function|
-11.What work should be performed by the gestured machine?| It should mimic the human gesture and pick up an object and place it | Function|
-12.How should the machine pick up the object?| The object should be picked up using the two fingers| Function|
+9.What is the maximum weight of the object that the machine should be able to pick?| Object should not weigh more than 50 grams | constraint|
+10.What should be the size of the object the machine should pick?|It should 2cm|Constraint|
+11.How many hours should the machine work continuously at a given time?|For 3-4 hours|Constraint|
+12.Should we use a sensor or program the machine to catch the human-gesture?|Task depends on the ease of making and working | Function|
+13.What work should be performed by the gestured machine?| It should mimic the human gesture and pick up an object and place it | Function|
+14.How should the machine pick up the object?| The object should be picked up using the two fingers| Function|
 
 Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
 
@@ -35,8 +37,9 @@ Following was the information obtained through basic research and customer inter
 |OBSERVATION FROM SURVEY| REQUIREMENTS|
 |-----------------------|-------------|
 1.Based on the weight of the machine and weight of the object can easily carry| The object weight should not exceed 50 gms
-2.Based on the cost of competing products in the market| cost of the gestured machine lie within the range of Rs.3500 to Rs.4000
-3.While lifting the machine it may loose few inner materials| Machine should not have sharp edges and should be non-corrosive
+2.Based on the time it has to work continuously| It should work for around 2-3 hours
+3.Based on the size of the object the 
+machine has to pick| It should not exceed 2cm.
 
 **1.1 Prepare a list of design objectives**
 
