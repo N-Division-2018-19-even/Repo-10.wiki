@@ -38,8 +38,8 @@ Following was the information obtained through basic research and customer inter
 |-----------------------|-------------|
 1.Based on the weight of the machine and weight of the object can easily carry| The object weight should not exceed 50 gms
 2.Based on the time it has to work continuously| It should work for around 2-3 hours
-3.Based on the size of the object the 
-machine has to pick| It should not exceed 2cm.
+3.Based on the size of the object the machine has to pick | It should not exceed 2cm
+
 
 **1.1 Prepare a list of design objectives**
 
