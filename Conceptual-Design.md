@@ -9,6 +9,14 @@
 
 ## User interaction-system behaviour table
 
-|steps|sense the human gesture user actions|system behaviour|
+## Sensing the human gesture
+
+|Steps|User Actions|System behaviour|
 |-|-|-|
 |1|User should make a gesture|It should sense the human gesture|
+
+## Lifting the objects
+
+|Steps|User Actions|System behaviour|
+|-|-|-|
+|1|User should place an object infront of the machine which is to picked up|It should mimic the human gesture and pick the object and place it.
