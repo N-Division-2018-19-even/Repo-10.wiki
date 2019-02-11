@@ -20,3 +20,9 @@
 |Steps|User Actions|System behaviour|
 |-|-|-|
 |1|User should place an object infront of the machine which is to picked up|It should mimic the human gesture and pick the object and place it.
+
+## The objects must lift with two fingers 
+
+|Steps|User Actions|System behaviour|
+|-|-|-|
+|1|The user should move his thumb and forefinger as a gesture|System should sense the motion of thumb and forefinger and pick the object and place it|
