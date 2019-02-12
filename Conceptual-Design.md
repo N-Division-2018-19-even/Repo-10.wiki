@@ -11,8 +11,11 @@
 |Sl.No|INPUT|OUTPUT|
 |-|-|-|
 |1|Electrical energy|Heat energy|
-|2|Gesture|Mimik the gesture|
+|2|Gesture|Mimick the gesture|
 |3|Data|Place the objects|
+
+![Black Box](https://user-images.githubusercontent.com/46957420/52629331-78284300-2edf-11e9-99ba-b10d8fbe2352.png)
+
 
 ## User interaction-system behaviour table
 
