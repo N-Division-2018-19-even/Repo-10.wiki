@@ -27,8 +27,11 @@
 |3|Pick the object using the two fingers||
 |4||Arm to be raised after picking the object|
 
-## The objects must lift with two fingers 
+## Place 
 
 |Steps|User Actions|System behaviour|
 |-|-|-|
-|1|The user should move his thumb and forefinger as a gesture|System should sense the motion of thumb and forefinger and pick the object and place it|
+|1||Arm should move as directed|
+|2||Arm should reach a location to palce the object|
+|3||Fingers must open to place the object|
+|4|Fingers must open to place the object|
