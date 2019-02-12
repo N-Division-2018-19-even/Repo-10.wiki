@@ -48,6 +48,9 @@
 |3||Fingers must open to place the object|
 |4|Fingers must open to place the object|
 
+## FUNCTIONAL TREE
+![Functional Tree](https://user-images.githubusercontent.com/46957420/52635372-b9c0ea00-2eef-11e9-9cad-97757a90f9d3.png)
+
 ## GLASS BOX
 
 ![Glass Box](https://user-images.githubusercontent.com/46957420/52629529-e0772480-2edf-11e9-99cd-f05162801642.png)
