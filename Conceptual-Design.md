@@ -9,17 +9,23 @@
 
 ## User interaction-system behaviour table
 
-## Sensing the human gesture
+## Gesture
 
 |Steps|User Actions|System behaviour|
 |-|-|-|
-|1|User should make a gesture|It should sense the human gesture|
+|1|User should make a gesture||
+|2||Sense the gesture|
+|3||motion of the arm|
+|4||Movement of fingers|
 
-## Lifting the objects
+## Pick
 
 |Steps|User Actions|System behaviour|
 |-|-|-|
-|1|User should place an object infront of the machine which is to picked up|It should mimic the human gesture and pick the object and place it.
+|1||Arm should reach object sensing the gesture|
+|2||The two fingers should come closer and pick the object|
+|3|Pick the object using the two fingers||
+|4||Arm to be raised after picking the object|
 
 ## The objects must lift with two fingers 
 
