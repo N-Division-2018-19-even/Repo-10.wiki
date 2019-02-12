@@ -45,3 +45,5 @@
 |2||Arm should reach a location to palce the object|
 |3||Fingers must open to place the object|
 |4|Fingers must open to place the object|
+
+![Glass Box](https://user-images.githubusercontent.com/46957420/52629529-e0772480-2edf-11e9-99cd-f05162801642.png)
