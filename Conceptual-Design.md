@@ -7,6 +7,13 @@
 3.The two fingers of the palm should be used by the machine to pick up the objects.
 
 
+## Black box representation
+|Sl.No|INPUT|OUTPUT|
+|-|-|-|
+|1|Electrical energy|Heat energy|
+|2|Gesture|Mimik the gesture|
+|3|Data|Place the objects|
+
 ## User interaction-system behaviour table
 
 ## Gesture
