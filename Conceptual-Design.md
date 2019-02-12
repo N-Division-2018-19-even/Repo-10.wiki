@@ -51,3 +51,15 @@
 ## GLASS BOX
 
 ![Glass Box](https://user-images.githubusercontent.com/46957420/52629529-e0772480-2edf-11e9-99cd-f05162801642.png)
+
+
+
+## Morphological chart
+
+
+|Functions|Mean 1|Mean 2|Mean 3|
+|-|-|-|-|
+|Transmission/receiving signals|Bluetooth|wifi|Toystick sensor|
+|Gesturing fingers body|Fiber body|Wooden body|Metal body|
+|Number of finger|2|3|4|
+|joints/Linkage in robot|Motor controlled joints|Ball joint|Cotter joint|
