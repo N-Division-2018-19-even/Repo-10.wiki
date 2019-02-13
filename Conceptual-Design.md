@@ -80,7 +80,7 @@ Design Idea 2 ![explo2](https://user-images.githubusercontent.com/46949203/52696
 
 3. It moves according to the gesture made by the hand.
  
-Design Idea 3(https://user-images.githubusercontent.com/46949203/52683633-6be8c800-2f69-11e9-9339-32e76612da07.jpg)
+Design Idea 3![explo](https://user-images.githubusercontent.com/46949203/52696751-c7c94600-2f95-11e9-94bf-26dfd016d997.jpg)
 1. It moves according to the code given by the user.
 
 2. The movement of arm can be programmed as per the position of the object
