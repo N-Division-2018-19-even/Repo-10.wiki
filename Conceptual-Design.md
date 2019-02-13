@@ -66,3 +66,9 @@
 |Gesturing fingers body|Fiber body|Wooden body|Metal body|
 |Number of finger|2|3|4|
 |joints/Linkage in robot|Motor controlled joints|Ball joint|Cotter joint|
+
+![](![img-20190211-wa0015](https://user-images.githubusercontent.com/46949203/52683621-5f646f80-2f69-11e9-873e-256c0d545227.jpg) 
+
+![explo2](https://user-images.githubusercontent.com/46949203/52683627-64c1ba00-2f69-11e9-8cf1-971533e582c6.jpg)
+ 
+![explo](https://user-images.githubusercontent.com/46949203/52683633-6be8c800-2f69-11e9-9339-32e76612da07.jpg)
