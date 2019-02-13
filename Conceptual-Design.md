@@ -72,7 +72,8 @@ Design Idea 1(![img-20190211-wa0015](https://user-images.githubusercontent.com/4
 
 2. There joints provide shoulder rotation, shoulder back and forth motion , elbow motion ,wrist up and down motion , wrist rotation and gripper motion.
 
-Design Idea 2(https://user-images.githubusercontent.com/46949203/52683627-64c1ba00-2f69-11e9-8cf1-971533e582c6.jpg)
+Design Idea 2 ![explo2](https://user-images.githubusercontent.com/46949203/52696596-6012fb00-2f95-11e9-8d77-2030d1b8e862.jpg)
+
 1. This machine is controlled by sensor.
 
 2. It has 360 rotation
