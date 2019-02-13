@@ -68,7 +68,26 @@
 |joints/Linkage in robot|Motor controlled joints|Ball joint|Cotter joint|
 
 ![](![img-20190211-wa0015](https://user-images.githubusercontent.com/46949203/52683621-5f646f80-2f69-11e9-873e-256c0d545227.jpg) 
+1. Robot arm has 5 direction of motion.
+
+2. There joints provide shoulder rotation, shoulder back and forth motion , elbow motion ,wrist up and down motion , wrist rotation and gripper motion.
 
 ![explo2](https://user-images.githubusercontent.com/46949203/52683627-64c1ba00-2f69-11e9-8cf1-971533e582c6.jpg)
+1. This machine is controlled by sensor.
+
+2. It has 360 rotation
+
+3. It moves according to the gesture made by the hand.
  
 ![explo](https://user-images.githubusercontent.com/46949203/52683633-6be8c800-2f69-11e9-9339-32e76612da07.jpg)
+1. It moves according to the code given by the user.
+
+2. The moment arm can be programmed as per the position of the object
+
+1. It is a two finger model
+
+2. It will sense and mimic the the human gesture.
+
+3. It can pick and place the objects .
+
+4. It is used in watch manufacturing industries where very tiny objects are used.
