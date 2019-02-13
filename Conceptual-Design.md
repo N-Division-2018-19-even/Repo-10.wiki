@@ -83,13 +83,14 @@
 1. It moves according to the code given by the user.
 
 2. The moment arm can be programmed as per the position of the object
+
 ![explo 4](https://user-images.githubusercontent.com/46949203/52691213-1f5fb580-2f86-11e9-8fee-23b98d11b00f.jpg)
 
 
-1.  It is a two finger model
+1. It is a two finger model
 
-2.  It will sense and mimic the the human gesture.
+2. It will sense and mimic the the human gesture.
 
-3.  It can pick and place the objects .
+3. It can pick and place the objects .
 
-4.  It is used in watch manufacturing industries where very tiny objects are used.
+4. It is used in watch manufacturing industries where very tiny objects are used.
