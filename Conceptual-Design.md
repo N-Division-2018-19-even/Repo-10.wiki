@@ -60,12 +60,13 @@
 ## Morphological chart
 
 
-|Functions|Mean 1|Mean 2|Mean 3|
-|-|-|-|-|
-|Transmission/receiving signals|Bluetooth|wifi|Toystick sensor|
-|Gesturing fingers body|Fiber body|Wooden body|Metal body|
-|Number of finger|2|3|4|
-|joints/Linkage in robot|Motor controlled joints|Ball joint|Cotter joint|
+|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
+|-|-|-|-|-|
+|Transmission/receiving signals|Bluetooth|wifi|Toystick sensor|IR Sensor|
+|Gesturing fingers body|Fiber body|Wooden body|Metal body|Hook|
+|Number of finger|2|3|4|5|
+|joints/Linkage in robot|Piviot joints|Ball and socket joint|Motor joint|Condyloid Joints|
+|Power supply|Battery|Solar cell|Power Bank|Adapter|
 
 Design Idea 1(![img-20190211-wa0015](https://user-images.githubusercontent.com/46949203/52683621-5f646f80-2f69-11e9-873e-256c0d545227.jpg) 
 1. Robot arm has 5 direction of motion.
