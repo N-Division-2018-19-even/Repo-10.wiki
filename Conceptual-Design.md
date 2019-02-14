@@ -53,7 +53,7 @@
 
 ## GLASS BOX
 
-![aakhri ummid](https://user-images.githubusercontent.com/46930339/52807448-7ca45580-30b1-11e9-9ab7-9008bb374b52.jpg)
+![1](https://user-images.githubusercontent.com/46930339/52807715-4fa47280-30b2-11e9-9802-c6c60eaec4c0.PNG)
 
 
 
