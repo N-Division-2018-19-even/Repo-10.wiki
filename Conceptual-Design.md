@@ -66,7 +66,7 @@
 
 
 Design Idea 1(![img-20190211-wa0015](https://user-images.githubusercontent.com/46949203/52683621-5f646f80-2f69-11e9-873e-256c0d545227.jpg) 
-1. Robot arm has 5 direction of motion.
+1. Robot arm has 4 direction of motion.
 
 2. There joints provide shoulder rotation, shoulder back and forth motion , elbow motion ,wrist up and down motion , wrist rotation and gripper motion.
 
