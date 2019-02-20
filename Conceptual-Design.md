@@ -84,7 +84,7 @@ Design Idea 3![explo](https://user-images.githubusercontent.com/46949203/5269675
 
 2. The movement of arm can be programmed as per the position of the object
 
-Design Idea 4![explo 4](https://user-images.githubusercontent.com/46949203/52696838-0b23b480-2f96-11e9-81c0-819f04f5b3f8.jpg)
+
 
 
 
