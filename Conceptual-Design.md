@@ -53,8 +53,7 @@
 
 ## GLASS BOX
 
-![1](https://user-images.githubusercontent.com/46930339/52807715-4fa47280-30b2-11e9-9802-c6c60eaec4c0.PNG)
-
+![Glass box](https://user-images.githubusercontent.com/46957420/53085363-b0a3ce80-3528-11e9-9b95-6a4a0d0e8924.png)
 
 
 
