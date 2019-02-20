@@ -16,7 +16,7 @@
 |3|Data|Place the objects|
 
 
-![Black Box](https://user-images.githubusercontent.com/46957420/52629331-78284300-2edf-11e9-99ba-b10d8fbe2352.png)
+![Black box](https://user-images.githubusercontent.com/46957420/53085905-f1501780-3529-11e9-832c-de675574edcb.png)
 
 
 ## User interaction-system behaviour table
