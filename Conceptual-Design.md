@@ -95,3 +95,5 @@ Design Idea 2 ![explo2](https://user-images.githubusercontent.com/46949203/52696
 3. It can pick and place the objects .
 
 4. It is used in watch manufacturing industries where very tiny objects are used.
+## Gesturing Machine
+![img-20190220-wa0014](https://user-images.githubusercontent.com/46930339/53086523-4b9da800-352b-11e9-8600-d3e478e4c69a.jpg)
