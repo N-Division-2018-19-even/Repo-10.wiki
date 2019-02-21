@@ -1,4 +1,5 @@
-Assign Weightage for the stated objectives
+Assign Weightage for the stated objectives.
+
 |Objectives|Weightage|
 |-|-|
 |safety|9|
