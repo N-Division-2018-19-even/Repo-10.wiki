@@ -22,9 +22,7 @@ Assign Weightage for the stated objectives.
 |-Score|_|-5|__|-5|-2|
 |Total|_|2|__|6|9|
 
-### The best concept selected=Concept design 4
-![image](https://user-images.githubusercontent.com/46956675/53087044-455bfb80-352c-11e9-9ccc-42a7ddd2ab63.png)
-
+### The best concept selected=Concept design 
 
 
 
@@ -52,16 +50,16 @@ Assign Weightage for the stated objectives.
 
 ### Clustering of Sub-function and function in to sub system in Glass box/function tree
 ## Functional tree VS Component hierarchy
-![image](https://user-images.githubusercontent.com/46953249/53071496-6d396800-3508-11e9-807b-75a460549dd2.png)
+
 
 ## Glass box with clustering
-![image](https://user-images.githubusercontent.com/46953249/53086098-70dde680-352a-11e9-897c-3dc8396f7a1d.png)
+
 
 ## List of sub-systems
-1. Gesture sensor controller
-2. Movement in multiple directions
-3. Dismantling the bomb
-4. Holding the dismantled bomb
+1. 
+2. 
+3.
+4. 
 
 ### Sub System 1
 ||Sub System 2|Sub System 3|Sub System 4|
