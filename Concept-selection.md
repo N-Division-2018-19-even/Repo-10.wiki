@@ -3,7 +3,7 @@ Assign Weightage for the stated objectives.
 |Objectives|Weightage|
 |-|-|
 |safety|9|
-|Erase of use|7|
+|Ease of use|7|
 |Portability|8|
 |Use of Standard parts|9|
 |cost|7|
@@ -14,10 +14,10 @@ Assign Weightage for the stated objectives.
 ## PUGH Chart
 |OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |---------|-----------|-------------|-----------|----------------|-------------|
-|Safety|4|-|Datum |++|+|
-|User-friendly |3|+ |Datum|+|++|
-|Cost|2|++|Datum|--|-|
-|Portability|1|-|Datum|-|+|
+|Safety|9|-|Datum |++|+|
+|User-friendly |7|+ |Datum|+|++|
+|Cost|7|++|Datum|--|-|
+|Portability|8|-|Datum|-|+|
 |+Score|_|7|__|11|11|
 |-Score|_|-5|__|-5|-2|
 |Total|_|2|__|6|9|
