@@ -52,6 +52,7 @@ Assign Weightage for the stated objectives.
 
 ![Component heirarchy](https://user-images.githubusercontent.com/46957420/53219097-af87b400-3684-11e9-878b-871530f10a28.png)
 
+  ## Glass Box With Clustering
 
 ![Glass box with clustering](https://user-images.githubusercontent.com/46957420/53219655-d21acc80-3686-11e9-9fa4-7154be266614.png)
 
