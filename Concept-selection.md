@@ -14,10 +14,10 @@ Assign Weightage for the stated objectives.
 ## PUGH Chart
 |OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |---------|-----------|-------------|-----------|----------------|-------------|
-|Safety|9|-|Datum |++|+|
+|Safety|9|+|Datum |++|+|
 |User-friendly |7|+ |Datum|+|++|
 |Cost|7|++|Datum|--|-|
-|Portability|8|-|Datum|-|+|
+|Portability|8|+|Datum|-|+|
 |+Score|_|7|__|11|11|
 |-Score|_|-5|__|-5|-2|
 |Total|_|2|__|6|9|
