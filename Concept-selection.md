@@ -48,6 +48,8 @@ Assign Weightage for the stated objectives.
 ||Cost|-2|Due to less but cost effective sub-components,the cost would certainly come down|
 ||Portability|1|The device is handy due to less number of components and not  able to move on the rugged surface|
 
+## Functional tree V/s Component Hierarchy
+
 ![Component heirarchy](https://user-images.githubusercontent.com/46957420/53219097-af87b400-3684-11e9-878b-871530f10a28.png)
 
 
