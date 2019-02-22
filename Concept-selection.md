@@ -52,10 +52,9 @@ Assign Weightage for the stated objectives.
 
 
 ## List of sub-systems
-1. Gesture sensor controller
-2. Movement in multiple directions
-3. Dismantling the bomb
-4. Holding the dismantled bomb
+1. Sensing the gesture
+2. Movement of robotic arm
+3. Picking and unpicking the object
 
 ### Sub System 1
 ||Sub System 2|Sub System 3|
