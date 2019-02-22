@@ -49,3 +49,35 @@ Assign Weightage for the stated objectives.
 ||Portability|1|The device is handy due to less number of components and not  able to move on the rugged surface|
 
 ![Component heirarchy](https://user-images.githubusercontent.com/46957420/53219097-af87b400-3684-11e9-878b-871530f10a28.png)
+
+
+## List of sub-systems
+1. Gesture sensor controller
+2. Movement in multiple directions
+3. Dismantling the bomb
+4. Holding the dismantled bomb
+
+### Sub System 1
+||Sub System 2|Sub System 3|
+|---|--------|
+|Material Interaction|0|0|
+|Energy interaction|1|1|
+|Data Interaction|0|1|
+|Spatial Interaction|1|1|
+
+### Sub System 2
+||Sub System 1|Sub System 3|
+|---|--------|-----------|
+|Material Interaction|0|1|
+|Energy interaction|1|1|
+|Data Interaction|0|1|
+|Spatial Interaction|1|1|
+
+### Sub System 3
+||Sub System 1|Sub System 2|
+|---|--------|-----------|
+|Material Interaction|0|0|
+|Energy interaction|1|0|
+|Data Interaction|0|1|
+|Spatial Interaction|0|1|
+
