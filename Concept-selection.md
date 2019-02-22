@@ -58,7 +58,7 @@ Assign Weightage for the stated objectives.
 
 ### Sub System 1
 ||Sub System 2|Sub System 3|
-|---|--------|
+|---|--------|----------|
 |Material Interaction|0|0|
 |Energy interaction|1|1|
 |Data Interaction|0|1|
