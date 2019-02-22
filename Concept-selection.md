@@ -31,10 +31,10 @@ Assign Weightage for the stated objectives.
 ## Justification
 |Design Idea No.|Objectives|Score given|Justification|
 |--|------|--|--------------|
-|1|Safety|9|Being a complex one and having large number of components and a bit tricky mechanism ,it is the least safe design|
+|1|Safety|9|It is safety enough to carry compared to others|
 ||User-friendly|7|The interaction of the gestures with the components would be easier due to proper connections|
-||Cost|14|The sub-components used are a bit costly one but feasible|
-||Portability|8|The device is the least portable one from movement point of view|
+||Cost|14|The sub-components used are a bit cheap one but feasible|
+||Portability|8|The device is the portable one from movement point of view because of light weight|
 |2|Safety||
 ||User-friendly|||
 ||Cost|||
