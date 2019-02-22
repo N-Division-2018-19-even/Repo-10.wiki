@@ -43,8 +43,8 @@ Assign Weightage for the stated objectives.
 ||User-friendly|3|The interaction would be like same way as they provide with compatible mechanism|
 ||Cost|-4|The component used bit costlier and so result in extra cost|
 ||Portability|-1|Being a heavy device it may be difficult to move on hard surface|
-|4|Safety|4|It is also safe enough to carry the operation but not as much as the other|
+|4|Safety|4|It is also not safe enough to carry the operation but not as much as the other|
 ||User-friendly|6|It is the best one from this point of view due to proper mechanism and their feasible movement|
 ||Cost|-2|Due to less but cost effective sub-components,the cost would certainly come down|
-||Portability|1|The device is handy due to less number of components and easy to be able to move on the rugged surface|
+||Portability|1|The device is handy due to less number of components and not  able to move on the rugged surface|
 
