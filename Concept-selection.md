@@ -18,9 +18,9 @@ Assign Weightage for the stated objectives.
 |User-friendly |7|+ |Datum|+|++|
 |Cost|7|++|Datum|--|-|
 |Portability|8|+|Datum|-|+|
-|+Score|_|7|__|11|11|
-|-Score|_|-5|__|-5|-2|
-|Total|_|2|__|6|9|
+|+Score|_|38|__|11|11|
+|-Score|_|0|__|-5|-2|
+|Total|_|38|__|6|9|
 
 ### The best concept selected=Concept design 
 
