@@ -1,4 +1,4 @@
-3D Model Of Base:
+Model Of Base:
 
 Bill Of Materials:
 
@@ -11,3 +11,4 @@ Bill Of Materials:
 Electronic Circuit Diagram:
 
 Flowchart:
+![Sprint 1 flowchart](https://user-images.githubusercontent.com/46957420/57011697-9c630880-6c20-11e9-87b5-f76008a68bb5.png)3D 
