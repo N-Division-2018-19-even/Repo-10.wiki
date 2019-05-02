@@ -16,3 +16,11 @@
 ## Circuit diagram
 ![sprint 2](https://user-images.githubusercontent.com/46932632/57095759-3b772580-6d31-11e9-8b4e-be33c44f3d78.PNG)
 
+## Subsystem3-Pick and unpick
+
+![3D-gripping](https://user-images.githubusercontent.com/46932632/57095846-74af9580-6d31-11e9-9eba-cc7dd56720b1.PNG)
+
+## Flowchart
+
+## Circuit diagram
+[sprint 3.docx](https://github.com/N-Division-2018-19-even/Repo-10/files/3139339/sprint.3.docx)
