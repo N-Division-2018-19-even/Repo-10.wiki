@@ -7,3 +7,6 @@ Bill Of Materials:
 |sl.no.|Name of the part|Quantity|
 |------|----------------|--------|
 |1|Acrylic Sheet|3|
+|2|Nuts|  |
+|3|Bolts|  |
+
