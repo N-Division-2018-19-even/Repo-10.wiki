@@ -9,4 +9,8 @@ Bill Of Materials:
 |1|Acrylic Sheet|3|
 |2|Nuts|  |
 |3|Bolts|  |
+|4|Metal Servo Motor|1|
+
+Flowchart:
+
 
