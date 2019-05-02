@@ -11,6 +11,18 @@
 
 ![sprint 1](https://user-images.githubusercontent.com/46932632/57095364-4c736700-6d30-11e9-9664-fadffebbc698.PNG)
 
+## Bill of materials
+
+
+|Sl.No.|Name of the part|Description|Quantity|
+|------|----------------|-----------|--------|
+|1|Wood| |1|
+|2|Metal servo motor|  |1|
+|3|Metal servo motor|   |1|
+|4|Nuts||8|
+|5|Bolts||8|
+|6|Acrylic sheet||2|
+
 ## Subsystem2-Sensing
 ![3D-sensing](https://user-images.githubusercontent.com/46932632/57095635-fd7a0180-6d30-11e9-9be9-a0110bf0fea5.PNG)
 
@@ -18,6 +30,15 @@
 
 ## Circuit diagram
 ![sprint 2](https://user-images.githubusercontent.com/46932632/57095759-3b772580-6d31-11e9-8b4e-be33c44f3d78.PNG)
+
+## Bill of materials
+|Sl.No.|Name of the part|Description|Quantity|
+|------|----------------|-----------|--------|
+|1|Metal servo motor| |1|
+|2|Nuts||6|
+|3|Bolts||6|
+|4|Acrylic sheet||2|
+
 
 ## Subsystem3-Pick and unpick
 
@@ -28,3 +49,11 @@
 ## Circuit diagram
 
 ![sprint 3](https://user-images.githubusercontent.com/46932632/57095981-c9eba700-6d31-11e9-8640-65e531d86269.PNG)
+
+## Bill of materials
+|Sl.No.|Name of the part|Description|Quantity|
+|------|----------------|-----------|--------|
+|1|Toy servo motor| |1|
+|2|Nuts||6|
+|3|Bolts||6|
+|4|Foam sheet||2|
