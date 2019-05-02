@@ -23,4 +23,5 @@
 ## Flowchart
 
 ## Circuit diagram
-[sprint 3.docx](https://github.com/N-Division-2018-19-even/Repo-10/files/3139339/sprint.3.docx)
+
+![sprint 3](https://user-images.githubusercontent.com/46932632/57095981-c9eba700-6d31-11e9-8640-65e531d86269.PNG)
