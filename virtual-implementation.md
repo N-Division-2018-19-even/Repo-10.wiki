@@ -14,3 +14,5 @@
 ## Flowchart
 
 ## Circuit diagram
+![sprint 2](https://user-images.githubusercontent.com/46932632/57095759-3b772580-6d31-11e9-8b4e-be33c44f3d78.PNG)
+
