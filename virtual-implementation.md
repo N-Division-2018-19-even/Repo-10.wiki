@@ -4,6 +4,9 @@
 
 ## Flowchart
 
+![Sprint 1 flowchart](https://user-images.githubusercontent.com/46957420/57011697-9c630880-6c20-11e9-87b5-f76008a68bb5.png)
+
+
 ## Circuit diagram
 
 ![sprint 1](https://user-images.githubusercontent.com/46932632/57095364-4c736700-6d30-11e9-9664-fadffebbc698.PNG)
