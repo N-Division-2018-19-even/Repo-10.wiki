@@ -12,6 +12,10 @@ Bill Of Materials:
 |5|Bolts|  |
 
 Flowchart:
+https://user-images.githubusercontent.com/46957420/57100055-9d3c8d00-6d3b-11e9-9aaa-7a929b4ec2f9.png
+
+Arduino code:
+
 
 
 
