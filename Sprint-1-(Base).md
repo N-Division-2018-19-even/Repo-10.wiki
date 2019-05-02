@@ -12,8 +12,6 @@ Bill Of Materials:
 |5|Bolts||8|
 |6|Acrylic sheet||2|
 
-Electronic Circuit Diagram:
-
 Flowchart:
 ![Sprint 1 flowchart](https://user-images.githubusercontent.com/46957420/57011697-9c630880-6c20-11e9-87b5-f76008a68bb5.png)
 
