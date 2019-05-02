@@ -1,6 +1,5 @@
 3D Model Of Sensing Part:
 
-https://user-images.githubusercontent.com/46957420/57099315-c78d4b00-6d39-11e9-949e-e46b623ce78e.jpeg
 
 Bill Of Materials:
 
