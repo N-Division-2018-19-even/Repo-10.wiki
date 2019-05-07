@@ -28,6 +28,8 @@
 ![3D-sensing](https://user-images.githubusercontent.com/46932632/57095635-fd7a0180-6d30-11e9-9be9-a0110bf0fea5.PNG)
 
 ## Flowchart
+![flow chart sensing](https://user-images.githubusercontent.com/46932632/57311241-e197a680-7108-11e9-97d4-af4abaeb3cec.PNG)
+
 
 ## Circuit diagram
 ![sprint 2](https://user-images.githubusercontent.com/46932632/57095759-3b772580-6d31-11e9-8b4e-be33c44f3d78.PNG)
