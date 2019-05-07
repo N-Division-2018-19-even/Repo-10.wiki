@@ -13,6 +13,10 @@
 |1|Wood| |1|
 |2|Metal servo motor|  |1|
 |3|Metal servo motor|   |1|
-|4|Nuts||8|
-|5|Bolts||8|
+|4|Nuts|5mm|8|
+|5|Bolts|5mm|8|
 |6|Acrylic sheet||2|
+|7|Toy servo||1|
+|8|Gears||2|
+|9|clamps||4|
+|10|Acrylic sheet||2|
