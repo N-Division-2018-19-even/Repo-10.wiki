@@ -8,15 +8,18 @@
 ![full circuit](https://user-images.githubusercontent.com/46932632/57096240-73329d00-6d32-11e9-805f-c99b63cc26f8.PNG)
 
 ## BOM
-|Sl.No.|Name of the part|Description|Quantity|
-|------|----------------|-----------|--------|
-|1|Wood|25cm*25cm |1|
-|2|Metal servo motor| 180rpm |1|
-|3|Metal servo motor|  180rpm |1|
-|4|Nuts|5mm|8|
-|5|Bolts|5mm|8|
-|6|Acrylic sheet|5mm*|2|
-|7|Toy servo||1|
-|8|Gears||2|
-|9|clamps||4|
-|10|Acrylic sheet||2|
+|SL.NO	|PART NAME|	MATERIAL WITH WHICH PART IS MADE UP OF	|DESCRIPTION ABOUT PART	| QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED |
+|---------|------------|---------|---------------|-------|-------|
+|1.|	Micro Controller|		|Arduino Mega 2560|	1	||
+|2.|	Acrylic sheet|		||	2|	|
+|3.|	Adaptor |	|	5V-2A|	1|	|
+|6.|	Jumper Wires|		|Male to Female & Female to Female|	15|	|
+|7.|	Breadboard |	White plastic|	400 point|	1|	|
+|8.|	|	Plastic and rubber|		|4|	|
+|9.|	Chassis|	Sheet metal|	28cm-17cm-2cm|	1|	Cutting and bending|
+|10.|	|	Steel| 		|4|	|
+|11.|	|	Plastic| 		|2|	|
+|12.|	Nuts and bolts|	Metal |	|	12|	|
+|13.|	Bluetooth module|	|	|	1|	|
+|14.|	Accelerometer| 	|	Mobile accelerometer|	1|	|
+|15.|	Jumper Wires|	|	Male to Female & Female to Female|	15|	|
