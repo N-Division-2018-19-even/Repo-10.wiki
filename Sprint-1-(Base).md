@@ -11,4 +11,6 @@ Flowchart:
 
 ## Test plan:
 In this attempt the arm should move in two degrees of freedom, first arm should move in vertical manner to hold the object ,then it is moved to another place (directed place according to gesture)to place the object 
-
+ 
+## Built sub system photo
+![physical-base](https://user-images.githubusercontent.com/46932632/57309183-42bd7b00-7105-11e9-9e79-bc1a44ba381c.PNG)
