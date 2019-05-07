@@ -2,7 +2,11 @@
 
 https://user-images.githubusercontent.com/46957420/57100204-f3a9cb80-6d3b-11e9-87fc-ad79dba0471c.jpeg
 
+## Subsystem
+Sensing
 
+## Fabrication plan
+Above the base sensing part is joined  -which means arm, two acrylic sheets are connected to base
 
 Flowchart:
 
@@ -11,5 +15,5 @@ https://user-images.githubusercontent.com/46957420/57099652-93665a00-6d3a-11e9-9
 
 Test Plan: 
 
-
+In this attempt arm should move according to gesturing
 
