@@ -13,13 +13,12 @@
 |1.|	Micro Controller|		|Arduino Mega 2560|	1	||
 |2.|	Acrylic sheet|		||	2|	|
 |3.|	Adaptor |	|	5V-2A|	1|	|
-|6.|	Jumper Wires|		|Male to Female & Female to Female|	15|	|
-|7.|	Breadboard |	White plastic|	400 point|	1|	|
-|8.|	|	Plastic and rubber|		|4|	|
-|9.|	Chassis|	Sheet metal|	28cm-17cm-2cm|	1|	Cutting and bending|
-|10.|	|	Steel| 		|4|	|
-|11.|	|	Plastic| 		|2|	|
-|12.|	Nuts and bolts|	Metal |	|	12|	|
-|13.|	Bluetooth module|	|	|	1|	|
-|14.|	Accelerometer| 	|	Mobile accelerometer|	1|	|
-|15.|	Jumper Wires|	|	Male to Female & Female to Female|	15|	|
+|4.|	Jumper Wires|		|Male to Female & Female to Female|	15|	|
+|5.|	Breadboard |	White plastic|	400 point|	1|
+|6.|	Chassis|	Sheet metal|	28cm-17cm-2cm|	1|	Cutting and bending|
+|7.|	Nuts and bolts|	Metal |	|	12|	|
+|8.|	Bluetooth module|	|	|	1|	|
+|9.|	Accelerometer| 	|	Mobile accelerometer|	1|	|
+|10.|	Jumper Wires|	|	Male to Female & Female to Female|	15|	|
+|11.| Metal servo motor|   |   |   |   |
+|12.|Toy servo|   |   |   |   |
