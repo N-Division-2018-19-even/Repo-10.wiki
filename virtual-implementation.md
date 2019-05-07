@@ -48,6 +48,7 @@
 ![3D-gripping](https://user-images.githubusercontent.com/46932632/57095846-74af9580-6d31-11e9-9eba-cc7dd56720b1.PNG)
 
 ## Flowchart
+![fc](https://user-images.githubusercontent.com/46932632/57311344-173c8f80-7109-11e9-8051-95ba02c96cdb.PNG)
 
 ## Circuit diagram
 
