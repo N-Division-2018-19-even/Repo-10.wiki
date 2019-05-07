@@ -10,12 +10,12 @@
 ## BOM
 |Sl.No.|Name of the part|Description|Quantity|
 |------|----------------|-----------|--------|
-|1|Wood| |1|
-|2|Metal servo motor|  |1|
-|3|Metal servo motor|   |1|
+|1|Wood|25cm*25cm |1|
+|2|Metal servo motor| 180rpm |1|
+|3|Metal servo motor|  180rpm |1|
 |4|Nuts|5mm|8|
 |5|Bolts|5mm|8|
-|6|Acrylic sheet||2|
+|6|Acrylic sheet|5mm*|2|
 |7|Toy servo||1|
 |8|Gears||2|
 |9|clamps||4|
