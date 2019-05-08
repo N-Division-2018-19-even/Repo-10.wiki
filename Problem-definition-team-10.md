@@ -78,7 +78,7 @@ a.Machine should pick the object of atleast 50 gms.
 
 b.Gestured machine should be around 1ft x 1ft x 1ft.
 
-c.The device should complete within 4 months.
+c.The designing of the device should be completed within 4 months.
 
 **Problem definition version 1.2**
 
