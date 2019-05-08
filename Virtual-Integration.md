@@ -15,10 +15,10 @@
 |3.|	Adaptor |	|	5V-2A|	1|	|
 |4.|	Jumper Wires|		|Male to Female & male to male|	15|	|
 |5.|	Breadboard |	White plastic|	400 point|	1|
-|6.|	Chassis|	Sheet metal|	28cm-17cm-2cm|	1|	Cutting and bending|
+|6.|	Chassis|	Sheet metal|	28cmx17cmx2cm|	1|	Cutting and bending|
 |7.|	Nuts and bolts|	Metal |	|	12|	|
 |8.|	Bluetooth module|	|	|	1|	|
 |9.|	Accelerometer| 	|	Mobile accelerometer|	1|	|
-|10.|	Jumper Wires|	|	Male to Female & Female to Female|	15|	|
+|10.|	Jumper Wires|	|	Male to Female & male to male|	15|	|
 |11.| Metal servo motor|   |   |   |   |
 |12.|Toy servo|   |   |   |   |
