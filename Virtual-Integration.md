@@ -4,6 +4,8 @@
 
 ## Flow chart
 
+https://user-images.githubusercontent.com/46957420/57351595-1dba1e00-7180-11e9-876c-1720c44af30e.png
+
 ## Circuit diagram
 ![full circuit](https://user-images.githubusercontent.com/46932632/57096240-73329d00-6d32-11e9-805f-c99b63cc26f8.PNG)
 
